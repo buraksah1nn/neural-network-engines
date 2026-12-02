@@ -6,7 +6,7 @@ A practice repository where I implement fundamental artificial neural network le
 ## Progress
 
 - [x] **Single-Layer Perceptron** (2D points, variable sample count, AND/XOR tests)
-- [ ] **Delta Learning Rule** (Continuous activation function and derivative-based update)
+- [x] **Delta Learning Rule** (Continuous activation function and derivative-based update)
 - [ ] **Single-Layer Multi-Class Network** (Separating regions for multiple classes)
 - [ ] **Multi-Layer Perceptron (MLP)** (Backpropagation for non-linearly separable problems like XOR)
 - [ ] **GUI Integration** (Visualizing points and decision boundaries)

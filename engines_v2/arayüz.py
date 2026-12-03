@@ -5,7 +5,7 @@ from tkinter import ttk
 from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
-DLL_YOLU = r"C:\Users\Burak ŞAHİN\Documents\3.sınıf\Yapay Sinir Ağları\source\repos\YSA Vize Ödevi\x64\Debug\YSA Vize Ödevi.dll"
+DLL_YOLU = r"C:\Users\..."
 motor = ctypes.CDLL(DLL_YOLU)
 
 # C++ fonksiyon imzaları

@@ -8,7 +8,8 @@ Temel yapay sinir ağı öğrenme kurallarını sıfırdan **C++** ile geliştir
 - [x] **Delta Öğrenme Kuralı (Delta Learning Rule)** — Sürekli aktivasyon fonksiyonu (bipolar sigmoid) ve türev tabanlı ağırlık güncelleme
 - [x] **Tek Katmanlı Çok Sınıflı Ağ (Multi-Class)** — Dinamik sınıf sayısı (2–5 sınıf) için karar bölgeleri ayırma
 - [x] **Arayüz Entegrasyonu (GUI)** — C++ DLL motorunun Python (`ctypes`) köprüsüyle bağlanması, hata grafiği ve karar yüzeyi görselleştirmesi
-- [ ] **Çok Katmanlı Algılayıcı (MLP)** — Doğrusal olarak ayrılamayan problemler (XOR vb.) ve regresyon için geriye yayılım (Backpropagation)
+- [x] **Çok Katmanlı Algılayıcı (MLP)** — Doğrusal olarak ayrılamayan problemler (XOR vb.) ve regresyon için geriye yayılım (Backpropagation)
+- [ ] **Regresyon**
 
 ## Ekran Görüntüleri
 
